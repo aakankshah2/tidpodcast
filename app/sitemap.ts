@@ -48,6 +48,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.6,
     },
+    {
+      url: `${SITE_URL}/topics/gcc-india`,
+      lastModified: new Date("2026-11-28"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
     ...slugEpisodeUrls,
     ...ytEpisodeUrls,
   ];

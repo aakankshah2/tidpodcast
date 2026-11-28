@@ -5,6 +5,7 @@ import Image from "next/image";
 import NavBar from "@/components/NavBar";
 import { getVideoById, getTranscript, fmt } from "@/lib/youtube";
 import { getEpisodeMeta, guestId } from "@/lib/episodeMeta";
+import { topicForVideo } from "@/lib/topics";
 import type { Metadata } from "next";
 
 const ACCENT = "#F5C518";
@@ -84,6 +85,7 @@ export default async function YTEpisode(
     : null;
 
   const meta = getEpisodeMeta(videoId);
+  const topic = topicForVideo(videoId);
   const guest = meta?.guest;
   // Naming the guest as a linked Person is what lets Google connect this page
   // to them as a public figure, rather than treating it as untitled video copy.
@@ -274,6 +276,14 @@ export default async function YTEpisode(
                 </div>
               </section>
             ) : null}
+
+            {/* Back-link to the topic page this episode feeds */}
+            {topic && (
+              <Link href={`/topics/${topic.slug}`} style={{ display: "block", marginBottom: 20, padding: "16px 22px", borderRadius: 14, background: SURFACE, border: `1px solid ${ACCENT}44`, textDecoration: "none" }}>
+                <span style={{ fontFamily: "var(--font-mono), monospace", fontSize: 10, color: ACCENT, letterSpacing: 1.4 }}>PART OF THE GCC MINI-SERIES</span>
+                <span style={{ display: "block", fontSize: 15, fontWeight: 700, color: TEXT, marginTop: 6 }}>{topic.title} →</span>
+              </Link>
+            )}
 
             {/* Description */}
             {video?.description && (

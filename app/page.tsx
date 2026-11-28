@@ -329,6 +329,12 @@ export default async function HomePage() {
                     style={{ display: "inline-flex", alignItems: "center", gap: 6, color: ACCENT, fontFamily: "var(--font-mono), monospace", fontSize: 11, letterSpacing: 0.8, textDecoration: "none" }}>
                     Watch playlist ↗
                   </a>
+                  {s.title === "GCC Mini Series" && (
+                    <Link href="/topics/gcc-india"
+                      style={{ display: "inline-flex", alignItems: "center", gap: 6, color: TEXT, fontFamily: "var(--font-mono), monospace", fontSize: 11, letterSpacing: 0.8, textDecoration: "none", marginTop: -8 }}>
+                      Read: GCCs in India, explained →
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>

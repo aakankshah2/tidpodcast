@@ -17,6 +17,7 @@ TID Podcast is the flagship media property of TID Collective. The show launched 
 - [Homepage](https://tidpodcast.in): Overview of the podcast, host bio, all active series, featured guests, and FAQ
 - [All guests](https://tidpodcast.in/guests): Full directory of every guest who has appeared on the show, pulled live from YouTube
 - [TID Collective](https://tidpodcast.in/collective): The broader ecosystem — TID Podcast (media), TID Consulting (corporate-innovation advisory), TID Ventures (early-stage investing)
+- [GCCs in India, explained](https://tidpodcast.in/topics/gcc-india): What a GCC (global capability centre) is, how companies set one up in India, how GCCs prove their value and use AI, answered by leaders from ANSR, Carrier, Kenvue, 7-Eleven, Okta and KDEM, each linked to the moment in the episode
 - [The Green Room](https://tidpodcast.in/green-room): How brands, future teammates and freelance creators can partner or work with TID Podcast
 
 ## Featured guests
