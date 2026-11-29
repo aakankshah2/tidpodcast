@@ -233,7 +233,7 @@ export default async function HomePage() {
             </div>
             <div className="kpi-divider" style={{ display: "flex", alignItems: "baseline", gap: 18, paddingLeft: 36, borderLeft: `1px solid ${ACCENT}1F` }}>
               <div style={{ fontFamily: "var(--font-display), system-ui", fontSize: 52, fontWeight: 700, letterSpacing: -2.5, color: ACCENT, lineHeight: 1 }}>
-                {"65K+"}
+                {"80K+"}
               </div>
               <div style={{ fontSize: 13, color: MUTED, fontFamily: "var(--font-mono), monospace", letterSpacing: 0.8 }}>INSTAGRAM</div>
             </div>
